@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell/Rent Parking - Smart Park Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Smart Park Management System</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="book-parking.html">Book Parking</a></li>
+                    <li><a href="sell-rent-parking.html">Sell/Rent Parking</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="sell-rent-parking">
+        <h2>Sell or Rent Your Parking Slot</h2>
+        <form id="sell-rent-form">
+            <label for="slot-location">Slot Location:</label>
+            <input type="text" id="slot-location" placeholder="Enter slot location" required>
+
+            <label for="slot-size">Slot Size:</label>
+            <select id="slot-size" required>
+                <option value="">Select Slot Size</option>
+                <option value="small">Small (Bike)</option>
+                <option value="medium">Medium (Car)</option>
+                <option value="large">Large (Truck)</option>
+            </select>
+
+            <label for="availability">Availability:</label>
+            <input type="text" id="availability" placeholder="e.g., 9 AM - 6 PM" required>
+
+            <label for="price">Price per Hour (INR):</label>
+            <input type="number" id="price" min="1" required>
+
+            <label for="type">Type:</label>
+            <select id="type" required>
+                <option value="">Select Type</option>
+                <option value="sell">Sell</option>
+                <option value="rent">Rent</option>
+            </select>
+
+            <label for="description">Description:</label>
+            <textarea id="description" rows="3" placeholder="Additional details"></textarea>
+
+            <button type="submit">List Slot</button>
+        </form>
+        <div id="sell-rent-status"></div>
+    </section>
+
+    <footer>
+        <p></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
